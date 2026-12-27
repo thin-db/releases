@@ -5,7 +5,7 @@ Choose the version you are running or the release line you want to upgrade to. E
 | Channel | Latest version | History |
 | --- | --- | --- |
 | Stable | In preparation | [Releases by version line](releases/README.md) |
-| Preview | [0.2.0-rc.11](previews/0.2/0.2.0-rc.11.md) | [Release candidates](previews/README.md) |
+| Preview | [0.2.0-rc.12](previews/0.2/0.2.0-rc.12.md) | [Release candidates](previews/README.md) |
 | Nightly | In preparation | [Dated builds](nightlies/README.md) |
 
 ## What changed since my version?
