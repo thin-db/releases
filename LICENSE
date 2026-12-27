@@ -1,0 +1,129 @@
+# thinDB Binary License Agreement
+
+| Item | Details |
+|---|---|
+| Licensor | ThinDB Labs Limited Liability Company, a Washington limited liability company (UBI 606 343 149) |
+| License version and effective date | Version 1.0, effective for each release on the date we publish it |
+| Applies to | thinDB binaries and Extension SDK files expressly distributed under this version, including designated stable, preview, release candidate and nightly builds |
+| Public terms | https://thindb.dev/license/1.0 |
+| Legal notices, enterprise and managed database licensing | licensing@thindb.dev |
+
+## 1. Parties and scope
+
+This agreement is between the licensor identified above (“we” or “us”) and the person or organization accepting it (“you”). If you accept on behalf of an organization, you represent that you have authority to bind it. In that case, the organization is the licensee.
+
+“Software” means the thinDB server and other proprietary executable components that we expressly identify as covered by this agreement. It includes their accompanying documentation to the extent we control the rights to it. Section 6 governs components with separate terms and the Extension SDK. Apart from the Extension SDK files, no source code is supplied under this agreement.
+
+Review the terms before installing or running the Software. By selecting the acceptance control provided for a download, or by installing or running the Software after being given notice of and access to these terms, you agree to them. If you do not agree, do not install or run the Software and delete copies obtained under these terms. For unattended use, an authorized person must review and accept the terms before initiating or authorizing the automated installation. Benchmarking and testing under section 3 need no acceptance step.
+
+## 2. Free binary license
+
+Subject to this agreement, we grant you a worldwide, nonexclusive, royalty-free license to download, install, copy, run and redistribute the unmodified Software in object-code form for lawful purposes, including commercial and production use, except for activities requiring a separate written agreement under sections 4A and 4B. The distribution conditions below and protections in section 5 apply to everyone.
+
+There are no per-user, data-volume, machine or core limits on eligible free use. There is no automatic conversion to a paid plan. The license for a release continues unless terminated under section 10.
+
+Subject to sections 4A and 4B, you may use the Software in your own infrastructure, in a third-party cloud or in a customer's environment. You may run internal services, sell products that use the Software, embed it in an application, include it in a container or appliance, operate a paid application and charge for installation, consulting, training or support. Check section 4A for enterprise use and section 4B for commercial database operations.
+
+Subject to sections 4A and 4B, you may distribute the unmodified Software separately or as part of a free or paid product under these conditions.
+
+1. Include this license, all applicable copyright and attribution notices, and the accompanying third-party license materials with each copy. Preserve the license version that applies to that copy.
+2. Give recipients reasonable notice of these terms and access to them before installation or use. Each recipient takes their rights to the Software directly from us and must independently satisfy the eligibility requirements of this agreement. You do not have authority to grant additional rights on our behalf.
+3. You may set separate terms and prices for your own products and services. Identify those terms as yours. Do not restrict recipients' rights to the Software under this agreement, suggest that you own thinDB, or imply our sponsorship, warranty or support.
+
+You may package the unchanged executable with your own installer, configuration, extensions and other files. You may reproduce the accompanying documentation as reasonably needed for use, support and distribution of the Software.
+
+## 3. Benchmarking and independent verification
+
+Anyone, including commercial testers and competitors, may test, compare and review the Software. You may publish your methods, results, failures and criticism without asking for permission or submitting findings to us first.
+
+You may use unattended runners, temporary machines, private caches and automated analysis. You may vary the data, SQL and system settings, and inspect external behavior, including query plans, output, logs, resource consumption, operating-system performance counters, file activity and generated test data. You may publish scripts, configurations, measurements, necessary excerpts of output and links to the binaries. Section 5 does not prohibit these activities.
+
+This permission includes ClickBench, people reproducing a submission and other public benchmarks. A paid testing or review service is permitted. If you also distribute the Software, follow section 2. Please identify the tested version, hardware, configuration and method where practical. You remain responsible for rights to any third-party material or data you publish.
+
+**No acceptance step for benchmarks.** You do not need to sign, click or register to use the Software for the activities in this section. We grant this permission directly to anyone who runs, hosts or automates a test or benchmark, including operators of public benchmark systems and people who only start a published script. It covers downloading, installing, copying and running the Software on any machine for that purpose. The permission is conditioned on compliance with section 5, and sections 6, 8 and 9 apply to it. Any other use of the Software requires acceptance under section 1.
+
+## 4A. Enterprise production and distribution
+
+**When written permission is required.** If you are a Large Enterprise, obtain a separate written agreement with us covering the relevant use before you or anyone acting for you first uses the Software in Production or distributes it to third parties commercially, either alone or as part of another product. This includes internal reporting, an application you operate for customers, and distributing software with an embedded copy of thinDB. An organization acting on a Large Enterprise's behalf may not carry out these restricted activities for it until that enterprise has obtained our permission. Section 4A applies in addition to section 4B. One agreement can expressly cover both.
+
+**Who qualifies.** A “Large Enterprise” is a for-profit entity in a Group whose worldwide consolidated annual revenue is at least US$1,000,000,000. “Group” includes the entity, its ultimate controlling parent and entities controlled directly or indirectly by that parent or by the entity. Control means holding more than half the voting power or having the legally enforceable power to direct management or operating policies. A minority investment alone does not establish control. A division, subsidiary or business unit may not calculate eligibility separately. A for-profit sole proprietorship counts as a for-profit entity for this purpose. An individual acting for an organization uses that organization's eligibility. Use in a genuinely personal capacity is assessed independently.
+
+**How to measure revenue.** Use the Group's most recently completed fiscal year, using its ordinary, consistently applied financial reporting standards. Use consolidated revenue after removing intragroup sales and transfers. If consolidated statements are unavailable, combine the members' revenue for the same period on this basis using reasonable, documented estimates where necessary. If the Group reports in another currency, convert using a published average exchange rate for the reporting period from a recognized central bank. A new independent Group with no completed fiscal year is below the threshold until it completes one. For acquisitions, assess the acquiring Group using its most recently completed fiscal year. A successor to a Group continues its reporting history. Reorganization within an existing Group does not reset its financial history.
+
+**What counts as Production.** “Production” means that the Software is relied upon to operate a business process, make actual business decisions, serve live end users or keep an operational backup, replica or disaster-recovery environment. Production can occur entirely within one company and on any infrastructure. It can involve a single machine or a single user.
+
+**Free testing and verification.** Regardless of size, you may download, install and copy the Software for nonproduction development, teaching, evaluation, migration testing, internal proof of concept and independent benchmarking under section 3. Testing a lawful copy of real data in isolation is allowed if the results are used only for testing or evaluation. A trial that actually runs an operational workload counts as Production, even if labeled a pilot. Section 3 permits reporting the results of genuine tests by any organization. A paid testing engagement is permitted if the Software is used only for those tests.
+
+**Customers and intermediaries.** An otherwise eligible user may rent infrastructure from a Large Enterprise to run its own deployment without counting the infrastructure provider's revenue. A customer's size alone does not disqualify an independent provider operating its own ordinary application. A customer merely using that application does not need a separate thinDB license. A Large Enterprise running its own copy, including an embedded copy delivered by a smaller vendor, or directing a contractor to run a deployment for it, must obtain its own written agreement. Providing an application with dedicated hosting does not by itself make it the customer's own database deployment. Changing the billing entity, account holder or brand does not change whose deployment it is.
+
+**Growth and acquisition.** Check eligibility before first restricted use, at each fiscal year-end and on a change of control. If a previously eligible user first becomes a Large Enterprise through growth or acquisition, it has 90 calendar days after the fiscal year-end or closing, as applicable, to obtain written permission or cease the restricted uses. During that period it may maintain previously authorized deployments and existing distribution commitments, but may not start new restricted deployments or commercial distributions without written permission. This transition never authorizes a managed service under section 4B. No automatic fee or retroactive charge applies for the period in which the use was permitted.
+
+## 4B. Commercial managed database services at any size
+
+This section applies regardless of revenue. All activities described as permitted in this section remain subject to section 4A and the other terms of this agreement.
+
+You need a separate written agreement with us to provide a **commercial managed database service** using the Software. This restriction applies when **all three** of the following conditions are met.
+
+1. **Operation for others.** You or someone acting on your behalf offers or operates the Software as an ongoing service for customers or other third parties. The provider assumes ongoing responsibility for operating the database, for example by provisioning, maintaining, scaling or managing the instances.
+2. **Database access as a product.** The service offers customers a managed database, or a substantial set of general-purpose database capabilities powered by the Software, as a product or a separately usable part of a product. Examples include a managed database instance, a general SQL endpoint for data customers control, or an equivalent API or console. The service can be branded under any name.
+3. **Commercial offering.** You charge for the database service or monetize it through a paid package, subscription, usage fee or other commercial arrangement. A trial or free tier of that commercial database offering is included. A genuinely free, independent service with no associated commercial database offering is permitted.
+
+This definition applies wherever the Software runs, including a provider's cloud, a customer's cloud account or a customer's premises. It also applies if the provider uses an intermediary to operate or sell the same service.
+
+**Ordinary applications.** Subject to section 4A, you may use thinDB to operate a paid application or website. Your customers may interact with reports, searches, dashboards, metrics, filters, exports and application-specific queries, including queries over their own data. These features alone do not make the application a managed database service. The question is whether you offer customers a general-purpose database to use as such.
+
+**Self-managed deployments and professional services.** Subject to section 4A, you may provide a self-hosted product containing the Software and charge for installation, migration, monitoring, maintenance, consulting or support while the customer retains operational control. Merely supplying ordinary infrastructure for a customer-controlled deployment does not make the infrastructure provider a thinDB operator. A provider that takes over operation and sells managed database access must apply the three conditions above, whatever the contract calls the work.
+
+**Internal use.** Subject to section 4A, a business may operate a shared database for its own departments, employees and contractors acting on its behalf. Charging internal costs to a department does not create a commercial managed database service.
+
+## 5. Implementation and notice protections
+
+Except as expressly permitted by this agreement, a separate applicable license, or law that cannot be waived by contract, you may not do the following or direct others to do so for you.
+
+1. Alter the thinDB executable, translate its machine code or create a modified version of the Software. Configuration, independent client and extension development, SQL, data conversion and packaging permitted by section 2 remain allowed.
+2. Reverse engineer, disassemble or decompile the Software, or attempt to reconstruct its source code or nonpublic implementation from the binaries. This includes using an AI system or another automated tool to do that work.
+3. Remove, obscure or alter license, copyright or attribution notices in the Software or distribute it under a misleading identity.
+
+These restrictions do not limit nonwaivable rights, including applicable rights to observe, study, test, make necessary copies, correct errors or obtain interoperability information. If a legal exception is conditional, those conditions apply. This agreement does not restrict independent development without prohibited use of the Software, work with public interfaces, or ordinary use of an AI assistant to write SQL, test integrations or analyze permitted benchmark results.
+
+## 6. Ownership and independent rights
+
+We and our licensors retain our respective rights in the Software. You retain your rights in your own data, applications, extensions, queries and benchmark materials. You may use the thinDB name accurately to identify the Software. You receive no general trademark license or right to suggest endorsement.
+
+Third-party components, including the bundled compiler and libraries, remain governed by their own licenses. Those licenses control for the components they cover. Nothing in this agreement removes permissions or obligations under those licenses or revokes or narrows rights already granted for any version, copy or component under a separate license.
+
+**Extension SDK.** The files in the `thindb-sdk` folder of the optional build tools (“SDK Files”) are supplied as source code so that you can write extensions for the Software. You may use, copy and modify the SDK Files to develop, test, compile and run extensions. You may distribute your extensions, including compiled code that contains parts of the SDK Files, under terms you choose and for a fee. You may also redistribute the SDK Files themselves with this license and their notices. The limits in items 1 and 2 of section 5 do not apply to the SDK Files. You own your extensions, and we keep our rights in the SDK Files. Running an extension in the Software remains subject to the rest of this agreement.
+
+## 7. Release status, support and data
+
+Production rights depend on sections 4A and 4B. A release labeled preview, release candidate or nightly may still contain defects, incompatible changes or storage formats that change between versions. You decide whether a release is suitable for your workload. Maintain recoverable backups, test upgrades separately and protect access to your systems and data.
+
+This agreement makes no commitment to provide support, fixes, continued download availability, compatibility, migration tools or service levels. We may stop offering a download without terminating rights already granted to compliant licensees. Separate written support agreements may provide additional commitments.
+
+## 8. Warranty disclaimer
+
+**To the extent allowed by applicable law, the Software is provided as is and as available. We and our licensors disclaim express, implied and statutory warranties, including merchantability, fitness for a particular purpose, title and noninfringement. We do not promise uninterrupted or error-free operation or that results will always be accurate.** Mandatory consumer rights remain in effect.
+
+## 9. Limits on liability
+
+To the extent permitted by law, neither we nor our licensors will be liable under this agreement for indirect, incidental, special, exemplary or consequential damages, or for lost profits, lost revenue, interruption of business or loss of data, even if advised that such losses might occur.
+
+Our aggregate liability and that of our licensors for claims relating to this agreement or use of the Software is limited to US$100. No disclaimer, exclusion or limit applies to fraud, intentional misconduct or liability that the law does not permit us to exclude or limit. Nonwaivable legal remedies remain available.
+
+## 10. Duration and termination
+
+This agreement begins upon acceptance. You may end it at any time by stopping use and deleting all copies held under it. We may terminate it by written notice for a material breach that you do not cure within 30 days after written notice describing the breach. We may terminate immediately by written notice for a material breach that cannot reasonably be cured.
+
+When the agreement ends, stop using and remove the Software from systems under your control. Copies in routine backups may remain inaccessible until ordinary deletion. You may keep your own data, published results and evaluation records. Rights to retain and publish the results of authorized tests survive termination. Your termination does not end the direct licenses of recipients who lawfully obtained copies from you before termination and continue to comply with this agreement. Sections 5 through 12 survive to the extent necessary to protect accrued rights, govern retained copies and resolve disputes. Termination does not affect independently licensed components or copies.
+
+## 11. Compliance and transfer
+
+You must comply with applicable export control, sanctions and other laws governing your use. Redistribution under section 2 does not assign this agreement. You may transfer this agreement to a successor that assumes its obligations in a merger, reorganization or sale of the affected business. The successor must independently satisfy sections 4A and 4B, including any applicable transition period. Other assignments by you require our written consent unless applicable law provides otherwise. We may transfer this agreement to a successor that assumes our obligations in connection with a merger, reorganization or sale of the Software business. Such a transfer does not reduce the rights already granted to you.
+
+## 12. Governing law and general provisions
+
+This agreement is governed by Washington State law, excluding its conflict-of-laws rules, and applicable United States federal law. The parties consent to the nonexclusive jurisdiction of the state and federal courts located in Washington State that have authority to hear the dispute. Mandatory consumer protections, choice-of-law rules and venue rights remain unaffected.
+
+Notices to us may be sent to the legal notice email listed above. We will send individual notices to an address you have provided or by another legally effective method. A failure to enforce a term is not a waiver. If a term is unenforceable, the remaining terms continue to the extent permitted by law.
+
+This agreement governs each release expressly distributed under this version. A separately signed agreement between you and us controls to the extent it covers the same use and conflicts with these terms. Later versions may have different terms. Publishing new terms does not amend this agreement for a release already obtained under it.
