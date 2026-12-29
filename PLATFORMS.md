@@ -1,15 +1,15 @@
-# Choose a ThinDB 0.2.0-rc.14 build
+# Choose a ThinDB 0.2.0-rc.15 build
 
 [The current preview](README.md) includes 13 server packages and six optional toolchains. Use the tools for the server's operating system and architecture across all CPU variants in that row.
 
 | Operating system | Processor | Standard package | CPU-specific packages |
 | --- | --- | --- | --- |
-| Linux | Intel or AMD 64-bit | [`linux-x86_64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-linux-x86_64.tar.gz) | [`linux-x86_64-v3`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-linux-x86_64-v3.tar.gz), [`linux-x86_64-v4`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-linux-x86_64-v4.tar.gz) |
-| Linux | ARM64 | [`linux-aarch64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-linux-aarch64.tar.gz) | [`linux-aarch64-graviton3`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-linux-aarch64-graviton3.tar.gz), [`linux-aarch64-graviton4`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-linux-aarch64-graviton4.tar.gz) |
-| Windows | Intel or AMD 64-bit | [`windows-x86_64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-windows-x86_64.zip) | [`windows-x86_64-v3`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-windows-x86_64-v3.zip), [`windows-x86_64-v4`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-windows-x86_64-v4.zip) |
-| Windows | ARM64 | [`windows-aarch64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-windows-aarch64.zip) | — |
-| macOS | Intel | [`macos-x86_64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-macos-x86_64.tar.gz) | [`macos-x86_64-v3`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-macos-x86_64-v3.tar.gz) |
-| macOS | Apple silicon | [`macos-aarch64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-macos-aarch64.tar.gz) | — |
+| Linux | Intel or AMD 64-bit | [`linux-x86_64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-linux-x86_64.tar.gz) | [`linux-x86_64-v3`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-linux-x86_64-v3.tar.gz), [`linux-x86_64-v4`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-linux-x86_64-v4.tar.gz) |
+| Linux | ARM64 | [`linux-aarch64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-linux-aarch64.tar.gz) | [`linux-aarch64-graviton3`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-linux-aarch64-graviton3.tar.gz), [`linux-aarch64-graviton4`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-linux-aarch64-graviton4.tar.gz) |
+| Windows | Intel or AMD 64-bit | [`windows-x86_64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-windows-x86_64.zip) | [`windows-x86_64-v3`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-windows-x86_64-v3.zip), [`windows-x86_64-v4`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-windows-x86_64-v4.zip) |
+| Windows | ARM64 | [`windows-aarch64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-windows-aarch64.zip) | — |
+| macOS | Intel | [`macos-x86_64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-macos-x86_64.tar.gz) | [`macos-x86_64-v3`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-macos-x86_64-v3.tar.gz) |
+| macOS | Apple silicon | [`macos-aarch64`](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-macos-aarch64.tar.gz) | — |
 
 ## Choosing a CPU variant
 

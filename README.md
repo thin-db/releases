@@ -5,22 +5,22 @@
   <p><a href="CHANGELOG.md">Release notes</a> · <a href="PLATFORMS.md">Platforms</a> · <a href="VERIFY.md">Verify a download</a></p>
 </div>
 
-> **Technical preview.** 0.2.0-rc.14 is a release candidate for 0.2.0. Try it on a separate copy of your data and keep your original sources.
+> **Technical preview.** 0.2.0-rc.15 is a release candidate for 0.2.0. Try it on a separate copy of your data and keep your original sources.
 
 thinDB is free to use, including in production, under the [thinDB Binary License 1.0](LICENSE). By installing or running it, you agree to its terms. Tests and benchmarks need no acceptance step. You need a separate agreement to sell a managed database service, or for production use or commercial distribution by a group with revenue of US$1 billion or more. Write to licensing@thindb.com.
 
-## Download 0.2.0-rc.14
+## Download 0.2.0-rc.15
 
 | System | Standard server | Optional build tools |
 | --- | --- | --- |
-| Linux Intel / AMD | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-linux-x86_64.tar.gz) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-tools-0.2.0-rc.14-linux-x86_64.tar.gz) |
-| Linux ARM64 | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-linux-aarch64.tar.gz) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-tools-0.2.0-rc.14-linux-aarch64.tar.gz) |
-| macOS Apple silicon | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-macos-aarch64.tar.gz) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-tools-0.2.0-rc.14-macos-aarch64.tar.gz) |
-| macOS Intel | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-macos-x86_64.tar.gz) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-tools-0.2.0-rc.14-macos-x86_64.tar.gz) |
-| Windows Intel / AMD | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-windows-x86_64.zip) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-tools-0.2.0-rc.14-windows-x86_64.zip) |
-| Windows ARM64 | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-0.2.0-rc.14-windows-aarch64.zip) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/thindb-tools-0.2.0-rc.14-windows-aarch64.zip) |
+| Linux Intel / AMD | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-linux-x86_64.tar.gz) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-tools-0.2.0-rc.15-linux-x86_64.tar.gz) |
+| Linux ARM64 | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-linux-aarch64.tar.gz) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-tools-0.2.0-rc.15-linux-aarch64.tar.gz) |
+| macOS Apple silicon | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-macos-aarch64.tar.gz) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-tools-0.2.0-rc.15-macos-aarch64.tar.gz) |
+| macOS Intel | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-macos-x86_64.tar.gz) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-tools-0.2.0-rc.15-macos-x86_64.tar.gz) |
+| Windows Intel / AMD | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-windows-x86_64.zip) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-tools-0.2.0-rc.15-windows-x86_64.zip) |
+| Windows ARM64 | [Server](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-0.2.0-rc.15-windows-aarch64.zip) | [Zig + SDK](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/thindb-tools-0.2.0-rc.15-windows-aarch64.zip) |
 
-[All CPU variants](PLATFORMS.md) · [Release notes](previews/0.2/0.2.0-rc.14.md) · [Checksums](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/SHA256SUMS) · [Manifest](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.14/manifest.json) · [Verification](VERIFY.md)
+[All CPU variants](PLATFORMS.md) · [Release notes](previews/0.2/0.2.0-rc.15.md) · [Checksums](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/SHA256SUMS) · [Manifest](https://github.com/thin-db/releases/releases/download/v0.2.0-rc.15/manifest.json) · [Verification](VERIFY.md)
 
 thinDB is an analytics database for large tables, joins and aggregations. Connect to the standalone server using a MySQL or experimental PostgreSQL client, or use the thinDB native protocol.
 
